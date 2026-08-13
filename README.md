@@ -137,3 +137,6 @@ This is a repo to track the latest autoregressive visual generation papers 🌟.
 68. StyleAR: Customizing Multimodal Autoregressive Model for Style-Aligned Text-to-Image Generation [Paper](https://arxiv.org/pdf/2505.19874), Arxiv 2025
 69. TensorAR: Refinement is All You Need in Autoregressive Image Generation [Paper](https://arxiv.org/pdf/2505.16324), Arxiv 2025
 70. D-AR: Diffusion via Autoregressive Models [Paper](https://arxiv.org/abs/2505.23660), Arxiv 2025
+71. SimpleAR: Pushing the Frontier of Autoregressive Visual Generation through Pretraining, SFT, and RL [[Paper](https://arxiv.org/abs/2504.11455)], Arxiv 2025
+72. OmniGen-AR: AutoRegressive Any-to-Image Generation [[Paper](https://arxiv.org/abs/2606.09156)], NeurIPS 2025
+73. ARM: An AutoRegressive Large Multimodal Model with Unified Discrete Representations [[Paper](https://arxiv.org/abs/2606.11188)], Arxiv 2026
