@@ -64,6 +64,7 @@ This is a repo to track the latest autoregressive visual generation papers 🌟.
 57. MergeVQ: A Unified Framework for Visual Generation and Representation with Disentangled Token Merging and Quantization [Paper](https://arxiv.org/pdf/2504.00999), Arxiv 2025
 58. GigaTok: Scaling Visual Tokenizers to 3 Billion Parameters for Autoregressive Image Generation [Paper](https://arxiv.org/pdf/2504.08736), Arxiv 2025
 59. MedITok: A Unified Tokenizer for Medical Image Synthesis and Interpretation [Paper](https://arxiv.org/pdf/2505.19225), Arxiv 2025
+60. Enhancing Vector Quantization with Distributional Matching: A Theoretical and Empirical Study [Paper](https://arxiv.org/abs/2506.15078), Arxiv 2025
 
 ## AutoRegressive Image Generation
 
